@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel booking</title>
+</head>
+<body>
+    <form>
+        <h1>Hotel Reservation</h1>
+        <div>
+            <label for="guest name">Guest Name</label><br>
+            <input type="text" >
+        </div>
+        <div>
+            <label for="check-in date">Check-in Date</label><br>
+            <input type="date" >
+        </div>
+        <div>
+            <label for="Check-out date">Check-out Date</label><br>
+            <input type="date" >
+        </div>
+        <div>
+            <label for="number of guest">Number of Guest</label><br>
+            <input type="number" >
+        </div>
+        <div>
+            <label for="room type">Room Type</label><br>
+            <select name="room type" required>
+                <option value="regular">Regular</option>
+                <option value="executive">Executive</option>
+                <option value="presidential">Presidential</option>
+                <option value="penthouse">Penthouse</option>
+                <option value="deluxe">Deluxe</option>
+            </select>
+        </div>
+        <button type="button">Book Now</button>
+    </form>
+</body>
+</html>
